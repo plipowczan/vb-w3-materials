@@ -69,7 +69,10 @@ Dla każdego milestone'u wypisz dokładnie:
 - **Bound:** {tury (Tech) / time-box (Builder)}
 - **Bramki decyzyjne (z §7):** przy których Open Questions agent ma PYTAĆ, nie zgadywać
 
-[KROK 4 — TYLKO Track Tech: gotowe /goal conditions]
+[KROK 4 — WARSTWA URUCHOMIENIOWA per track]
+Każdy milestone musisz jakoś URUCHOMIĆ. Format zależy od §5. Wygeneruj dokładnie jeden z poniższych — ten zgodny z trackiem.
+
+**[KROK 4A — Track Tech: gotowe /goal conditions]**
 Jeśli §5 = Track Tech, dla każdego milestone'u dodaj gotową komendę `/goal` w jednej linii, ze 4 elementami:
 
 ```
@@ -78,7 +81,25 @@ Jeśli §5 = Track Tech, dla każdego milestone'u dodaj gotową komendę `/goal`
 
 Limit jednej komendy: 4000 znaków. Każdy `/goal` MUSI mieć bound ("or stop after N turns") — żaden nie leci w nieskończoność.
 
-Dla Track Builder pomiń ten krok — milestone = briefing w narzędziu (Lovable/v0), DoD ten sam, bez `/goal`.
+**[KROK 4B — Track Builder: gotowe briefy do wklejenia]**
+Jeśli §5 = Track Builder, dla każdego milestone'u wygeneruj **gotowy brief do skopiowania 1:1 do Lovable/v0** — bo narzędzie nie czyta plików z dysku, więc cały kontekst musi być w wiadomości. To odpowiednik linii `/goal` z 4A: uczestnik NIE montuje briefu sam, tylko kopiuje gotowca.
+
+Każdy brief w osobnym bloku kodu, dokładnie ta struktura:
+
+```
+=== BRIEF M{N} — {nazwa warstwy} ===
+Zbuduj: {jeden ekran / jeden feature — NIE cały milestone naraz, jeśli M ma kilka ekranów, rozbij na osobne briefy M{N}.1, M{N}.2}
+Ścieżka (Core Flow §3): {fragment A→B→C który ten ekran realizuje}
+Brand: trzymaj się brand reference (jest w Knowledge) — przypomnienie: {primary HEX, font nagłówków}
+Zrobione, gdy (DoD): {binarne, sprawdzalne kryterium — to samo co w goals.md}
+Zakres: TYLKO to. Obsłuż stany puste i błędy. Nic poza Core Flow §3.
+{jeśli ten ekran dotyka Open Question z §7: "Decyzja do podjęcia przeze mnie: {pytanie} — zapytaj, nie zgaduj."}
+```
+
+Zasady generacji briefów:
+- **1 brief = 1 ekran/feature.** Reguły projektu siedzą w Lovable Knowledge → NIE powtarzaj ich w briefie (stack, zakazy §6, pełny brand). Briefe ma być krótki i wykonalny.
+- Kolejność briefów = kolejność milestone'ów (M1→M5). Uczestnik wkleja M1, sprawdza DoD, dopiero M2.
+- Bound (time-box) zostaje w `goals.md` jako informacja, nie w briefie.
 
 [KROK 5 — PODSUMOWANIE]
 Na końcu sprawdź i potwierdź:
@@ -102,7 +123,7 @@ Na końcu sprawdź i potwierdź:
 - [ ] `goals.md` ma 3–5 milestone'ów (M1 fundament → M_ostatni deploy)
 - [ ] Każdy milestone: capability + mapowanie do §3 + binarne DoD + bound + bramki §7
 - [ ] (Track Tech) każdy milestone ma gotowy `/goal <condition>` z 4 elementami, ≤ 4000 znaków
-- [ ] (Track Builder) milestone = briefing, ten sam DoD, bez `/goal`
+- [ ] (Track Builder) każdy milestone ma gotowy brief do wklejenia (1 brief = 1 ekran), reguły NIE powtórzone (są w Knowledge)
 - [ ] Zapisane jako `goals.md` — przynieś na środę razem z `prd.md`
 
 ## Przykład (MentorMatch — pilotaż)
