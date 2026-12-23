@@ -15,7 +15,7 @@ Na obu spotkaniach przeszliśmy ten sam łańcuch — od artefaktów z W1/W2 do 
 | | Repozytorium | Wersja live |
 |---|---|---|
 | **Track Builder (Lovable)** | https://github.com/plipowczan/cleartable-blank-canvas | https://clear-table-start.lovable.app/login |
-| **Track Tech (Claude Code)** | https://github.com/plipowczan/cleartable-demo | wyłączona po kursie |
+| **Track Tech (Claude Code)** | https://github.com/plipowczan/cleartable-demo | https://cleartable-demo.vercel.app/ (baza dema może być wyłączona, uruchom je u siebie z repozytorium) |
 | **Szablon startowy (oba tracki)** | https://github.com/plipowczan/vb-mvp-template — *Use this template* | — |
 
 > 🎥 **Nagrania obu spotkań** (z hasłami) — w zamkniętym Skool kohorty: https://www.skool.com/ai-startup-builders-2-6756/classroom/05ac1dc0?md=3659342d97154d76b8a2fd9c9570b683
