@@ -39,3 +39,7 @@ brand.md  →  prd.md  →  reguły projektu  →  milestones (goals.md)  →  b
 ```
 
 Każdy krok konsumuje poprzedni. Pełny opis: [PLAYBOOK.md](./PLAYBOOK.md).
+
+## Licencja
+
+[MIT](./LICENSE). Możesz używać, zmieniać i rozwijać te materiały, także komercyjnie.

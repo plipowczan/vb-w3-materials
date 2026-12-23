@@ -15,7 +15,7 @@ Na obu spotkaniach przeszliśmy ten sam łańcuch — od artefaktów z W1/W2 do 
 | | Repozytorium | Wersja live |
 |---|---|---|
 | **Track Builder (Lovable)** | https://github.com/plipowczan/cleartable-blank-canvas | https://clear-table-start.lovable.app/login |
-| **Track Tech (Claude Code)** | https://github.com/plipowczan/cleartable-demo | https://cleartable-demo.vercel.app/ |
+| **Track Tech (Claude Code)** | https://github.com/plipowczan/cleartable-demo | wyłączona po kursie |
 | **Szablon startowy (oba tracki)** | https://github.com/plipowczan/vb-mvp-template — *Use this template* | — |
 
 > 🎥 **Nagrania obu spotkań** (z hasłami) — w zamkniętym Skool kohorty: https://www.skool.com/ai-startup-builders-2-6756/classroom/05ac1dc0?md=3659342d97154d76b8a2fd9c9570b683
@@ -141,7 +141,7 @@ Na żywo kilka rzeczy się nie udało albo zostały pominięte (outage, czas, da
 
 4. **Migracja bazy nie zaaplikowała się sama** [S2 · ~01:08:00]. Wzorzec naprawy: **wklej treść błędu do sesji**, agent sam zrobi `supabase db push`. W demo pierwsza migracja padła, bo na zdalnym projekcie nie było rozszerzenia `pgcrypto` — token wygenerowano przez `gen_random_uuid()` (też unikalny). Jak Twoja migracja pada na rozszerzeniu — to typowe, nie blokujące.
 
-5. **Vercel Deployment Protection (401)** — częsta pułapka, **nie pokazana na żywo**. Nowe projekty Vercel zwracają **401** na „surowych" aliasach deploymentu dla niezalogowanych; publiczny jest tylko **canonical alias** (np. `cleartable-demo.vercel.app`). Przed ogłoszeniem linka sprawdź w incognito albo wyłącz Protection (Settings → Deployment Protection).
+5. **Vercel Deployment Protection (401)** — częsta pułapka, **nie pokazana na żywo**. Nowe projekty Vercel zwracają **401** na „surowych" aliasach deploymentu dla niezalogowanych; publiczny jest tylko **canonical alias** (np. `twoj-projekt.vercel.app`). Przed ogłoszeniem linka sprawdź w incognito albo wyłącz Protection (Settings → Deployment Protection).
 
 6. **Logowanie magic link testuj OSOBIŚCIE** — agent nie ma prawdziwej skrzynki, więc tego nie sprawdzi za Ciebie. Uwaga: Supabase na darmowym planie ma **limit ~2 maile/godz.** — przy wielokrotnym re-teście logowania trafisz na rate limit (to ograniczenie, nie błąd).
 
