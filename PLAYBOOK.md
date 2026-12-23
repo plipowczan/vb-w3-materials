@@ -2,6 +2,7 @@
 
 > **Autor:** Paweł Lipowczan (PLSoft) · **Wersja:** 1.0 dla kohorty SB#2 (czerwiec 2026)
 > **Cel tygodnia:** Twoja wizja jako **działająca aplikacja pod publicznym URL-em** — gotowa na ruch z landing page'a (W2) i analitykę produktową (W4).
+> **Czytasz to poza kursem?** Dni tygodnia traktuj jako plan 7 dni pracy. **W1** to walidacja problemu (rozmowy z klientami), **W2** to klient i pozycjonowanie (razem z landing page'em), **W4** to pierwsi użytkownicy i analityka po wdrożeniu. „Spotkania” to sesje kursu z czerwca 2026.
 > Playbook przetestowany end-to-end na pilotażu (MentorMatch — zob. ostatnia sekcja: realne czasy i koszty).
 
 ---
@@ -70,12 +71,12 @@ Pliki, które prowadzisz przez tydzień (w repo / folderze projektu):
 3. **Stwórz `brand.md`** — użyj **PROMPT_Brand Reference** (dostarczony w materiałach W3). *(Track Tech z szablonu: po prostu `/brand` w Claude Code.)*
    - **Ścieżka A** — masz opublikowany LP: prompt wyekstrahuje kolory, fonty i ton z tego, co już zwalidowałeś
    - **Ścieżka B** — nie masz LP/brandu: prompt zaprojektuje brand od zera z Twojego ICP i pozycjonowania (wybierzesz 1 z 2 zaproponowanych kierunków)
-4. **(Track Tech, opcjonalnie)** Zainstaluj shared-skills — publiczne repo [200iqlabs/shared-skills](https://github.com/200iqlabs/shared-skills). *(Jeśli zacząłeś z szablonu, komendy `/brand` `/prd` `/reguly` `/milestones` już masz — shared-skills dokłada pełne skille `prd` i `/prepare-goal` jako mocniejszy wariant.)* W sesji Claude Code w repo projektu:
+4. **(Track Tech, opcjonalnie)** Zainstaluj shared-skills — publiczne repo [200iqlabs/shared-skills](https://github.com/200iqlabs/shared-skills). *(Jeśli zacząłeś z szablonu, komendy `/brand` `/prd` `/reguly` `/milestones` już masz — shared-skills dokłada pełne skille `prd` i `/ss:prepare-goal` jako mocniejszy wariant.)* W sesji Claude Code w repo projektu:
    ```
    /plugin marketplace add 200iqlabs/shared-skills
-   /plugin install 200iqlabs-agent-skills
+   /plugin install ss@shared-skills
    ```
-   Dostajesz m.in. `/prepare-goal` (Faza 4) i skill `prd` (Faza 1 — zamiast uniwersalnego promptu). Sprawdź od razu: wpisz `/prepare-goal` i zobacz, czy się uruchamia.
+   Uruchom Claude Code od nowa. Dostajesz m.in. `/ss:prepare-goal` (Faza 4) i `/ss:prd` (Faza 1 — zamiast uniwersalnego promptu). Sprawdź od razu: wpisz `/ss:prepare-goal` i zobacz, czy się uruchamia.
 5. **(Track Tech, rekomendowane)** Zainstaluj skill designowy [impeccable](https://github.com/pbakaus/impeccable) (open-source, >10k ⭐) — w katalogu projektu:
    ```
    npx impeccable skills install
@@ -95,7 +96,7 @@ W ustawieniach projektu (Settings → API) znajdziesz 3 klucze. Do `.env.local`:
 - [ ] Artefakty W1/W2 w jednym miejscu
 - [ ] Konta założone i sprawdzone logowaniem
 - [ ] `brand.md` istnieje **z konkretnymi HEX-ami i nazwami fontów** (nie "kolory z LP")
-- [ ] (Track Tech) `/prepare-goal` i `/impeccable` odpowiadają w Claude Code
+- [ ] (Track Tech) `/ss:prepare-goal` i `/impeccable` odpowiadają w Claude Code
 
 ### Czego NIE robić
 
@@ -157,7 +158,7 @@ PRD mówi **CO** budujemy. Reguły mówią, **JAK narzędzie ma się zachowywać
 2. Wynik wklej w narzędzie:
    - **Lovable** → Project Settings → **Knowledge** *(a jeśli masz włączony GitHub sync — Lovable czyta też `AGENTS.md`/`CLAUDE.md` z repo, więc reguły z szablonu działają bez ręcznego wklejania)*
    - **v0** → ustawienia projektu / instructions
-   - **Claude Code** → plik **`CLAUDE.md`** w głównym katalogu repo
+   - **Claude Code** → plik **`AGENTS.md`** w głównym katalogu repo, a w `CLAUDE.md` jedna linia `@AGENTS.md` (szablon ma to już ustawione)
    - inne narzędzia agentowe → plik **`AGENTS.md`** (otwarty standard)
 3. Test: zapytaj narzędzie "jakie są reguły tego projektu?" — ma odpowiedzieć Twoją konstytucją
 
@@ -206,7 +207,7 @@ Zapisz w `goals.md`: lista M1–M5 + który fragment Core Flow z §3 realizuje k
 
 **Jak wygenerować `goals.md`:** użyj **PROMPT_Milestones** (pełna treść: Załącznik na końcu dokumentu) — bierze Twój `prd.md` i rozbija Core Flow na M1–M5 z binarnym DoD i bramkami decyzyjnymi z §7. *(Track Tech z szablonu: `/milestones`.)* Robimy to razem na Spotkaniu 2, ale możesz przyjść z gotowym szkicem.
 
-**Track Tech (Claude Code):** masz na wierzchu automatyzację `/goal`. Workflow: `/prepare-goal <opis>` generuje gotowy goal-condition (end state + proof + constraints + bound) → `/goal <condition>` w **świeżej sesji** → agent pracuje autonomicznie → review → następny. Te same M1–M5 jako capability. PROMPT_Milestones (Track Tech) generuje też gotowe linie `/goal` per milestone.
+**Track Tech (Claude Code):** masz na wierzchu automatyzację `/goal`. Workflow: `/ss:prepare-goal <opis>` generuje gotowy goal-condition (end state + proof + constraints + bound) → `/goal <condition>` w **świeżej sesji** → agent pracuje autonomicznie → review → następny. Te same M1–M5 jako capability. PROMPT_Milestones (Track Tech) generuje też gotowe linie `/goal` per milestone.
 
 > **Twoje środowisko nie ma `/goal`?** (Cursor, czysty czat, v0, Lovable, inny harness) — to **nie problem, to ścieżka domyślna.** `/goal` jest tylko automatyzacją Claude Code na wierzchu milestone'ów. Bez niej: milestone = **jednostka uruchamiana ręcznie.** Bierzesz M{N} z `goals.md`, wklejasz jego **Definition of Done jako definicję "zrobione"** do briefingu w swoim narzędziu, iterujesz aż DoD przejdzie, dopiero wtedy następny. Output PROMPT_Milestones (binarne DoD + bramki decyzyjne per milestone) jest dokładnie tym, co wklejasz — niezależnie od narzędzia. Tor Builder w tym playbooku to właśnie ten tryb.
 
@@ -229,7 +230,7 @@ opisz milestone w briefingu (z brand.md!)  →  Lovable generuje  →  sprawdź 
 ### Rytm pracy per goal (Track Tech)
 
 ```
-/prepare-goal  →  /goal w świeżej sesji  →  agent pracuje  →  review checkpoint  →  next
+/ss:prepare-goal  →  /goal w świeżej sesji  →  agent pracuje  →  review checkpoint  →  next
 ```
 
 - **Zawsze świeża sesja per goal** — kontekst poprzedniego goala obniża jakość
@@ -331,12 +332,4 @@ Efekt: działający marketplace pod publicznym URL-em (auth Google, lista mentor
 
 Week 4 (Wojtek) = soft launch + analityka + iteracja na feedbacku userów. Zasada: drobne zmiany pod konkretny feedback, NIE przepisywanie PRD. Jeśli feedback wymusza duży rewrite — to uczciwy sygnał, że scope był cięty nie tam, gdzie trzeba. Wracasz do insightów W1/W2, nie do kodu.
 
-Track Builder, który chce kontynuować po programie: rozważ eksport kodu / przepisanie na stack Tech — porozmawiajmy indywidualnie.
-
----
-
-_Pytania w trakcie tygodnia → grupa programu. Bloker > 30 min = pisz. Powodzenia! 🚀_ na stack Tech — porozmawiajmy indywidualnie.
-
----
-
-_Pytania w trakcie tygodnia → grupa programu. Bloker > 30 min = pisz. Powodzenia! 🚀_
+Track Builder, który chce kontynuować po programie: rozważ eksport kodu / przepisanie na stack Tech.

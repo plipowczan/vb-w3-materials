@@ -1,6 +1,6 @@
 # Materiały — AI Startup Builders #2, Week 3 (MVP & vibe coding)
 
-Komplet materiałów z mojego modułu W3. Wszystko do **czytania** w jednym miejscu. Tu **nie budujesz** — do buildu jest osobny szablon (niżej).
+Komplet materiałów z mojego modułu na kursie Startup Builders #2 (czerwiec 2026). W1, W2 i W4 w tekście to tygodnie kursu: walidacja problemu, klient i pozycjonowanie, pierwsi użytkownicy i analityka. Wszystko do **czytania** w jednym miejscu. Tu **nie budujesz** — do buildu jest osobny szablon (niżej).
 
 ## Co tu jest
 
@@ -28,7 +28,7 @@ Do budowy MVP używasz **szablonu build** (czysty scaffold + komendy):
 
 **Skille / narzędzia agentowe:**
 - **impeccable** — skill designowy, który tępi „AI-design tells" (Inter wszędzie, fioletowe gradienty, karty w kartach): [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable). Instalacja: `npx impeccable skills install` lub `/plugin marketplace add pbakaus/impeccable`.
-- **shared-skills** — skille `prd` i `/prepare-goal` (Track Tech): [github.com/200iqlabs/shared-skills](https://github.com/200iqlabs/shared-skills).
+- **shared-skills** — skille `/ss:prd` i `/ss:prepare-goal` (Track Tech): [github.com/200iqlabs/shared-skills](https://github.com/200iqlabs/shared-skills).
 - **OpenSpec / opsx** — spec-driven development, gdy projekt rośnie poza MVP: [github.com/Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec). Workflow `/opsx:*`.
 
 ## Kolejność pracy (skrót)
@@ -39,7 +39,3 @@ brand.md  →  prd.md  →  reguły projektu  →  milestones (goals.md)  →  b
 ```
 
 Każdy krok konsumuje poprzedni. Pełny opis: [PLAYBOOK.md](./PLAYBOOK.md).
-
----
-
-_Pytania → grupa programu. Bloker > 30 min = pisz._

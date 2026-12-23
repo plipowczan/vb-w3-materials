@@ -15,7 +15,7 @@ Bez reguł: w środę wkleisz brand do promptu, w czwartek zapomnisz — i dosta
 |---|---|
 | **Builder — Lovable** | Project Settings → **Knowledge** (wklej całość) |
 | **Builder — v0** | Project → ustawienia / instructions |
-| **Tech — Claude Code** | Plik **`CLAUDE.md`** w katalogu głównym repo |
+| **Tech — Claude Code** | Plik **`AGENTS.md`** w katalogu głównym repo, a w `CLAUDE.md` jedna linia `@AGENTS.md` |
 | Inne narzędzia agentowe | Plik **`AGENTS.md`** w repo (otwarty standard czytany przez większość narzędzi) |
 
 ## JAK UŻYWAĆ PROMPTU

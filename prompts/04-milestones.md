@@ -16,7 +16,7 @@ PRD mówi CO zbudować. `goals.md` mówi **W JAKIEJ KOLEJNOŚCI i jak sprawdzić
 
 ## Track Tech — masz skill zamiast promptu
 
-Jeśli jesteś na Track Tech (Claude Code), użyj skilla **`/prepare-goal`** z shared-skills — produkuje gotowy `/goal <condition>` z 4 elementami (end state · proof · constraints · bound). Ten prompt robi to samo uniwersalnie + dodatkowo generuje warstwę milestone'ów dla całości.
+Jeśli jesteś na Track Tech (Claude Code), użyj skilla **`/ss:prepare-goal`** z shared-skills — produkuje gotowy `/goal <condition>` z 4 elementami (end state · proof · constraints · bound). Ten prompt robi to samo uniwersalnie + dodatkowo generuje warstwę milestone'ów dla całości.
 
 ## JAK UŻYWAĆ PROMPTU
 
@@ -55,7 +55,7 @@ Zastosuj sztywne grupowanie po warstwie (NIE 1 milestone = 1 user story):
 
 Zasady kolejności (absolutne): M1 fundament pierwszy · dane przed UI · deploy ostatni · sekwencyjnie, bez równoległości · NIE rób baseline OpenSpec (overhead w 7 dni). Jeśli Core Flow jest mały, możesz połączyć M3+M4 → wtedy 4 milestone'y zamiast 5 (to OK).
 
-> ⚠️ **Realny koszt (z pilotażu):** bounds w turach bywają 4–5× wyższe niż intuicja (pełny stack Next.js+Supabase to ~360–450 tur łącznie, nie 75). Deploy (M5) zaniżany najczęściej. Traktuj bounds jako informację kosztową, nie sztywny limit — Tech: `/prepare-goal` i tak sam dobiera bound do zakresu.
+> ⚠️ **Realny koszt (z pilotażu):** bounds w turach bywają 4–5× wyższe niż intuicja (pełny stack Next.js+Supabase to ~360–450 tur łącznie, nie 75). Deploy (M5) zaniżany najczęściej. Traktuj bounds jako informację kosztową, nie sztywny limit — Tech: `/ss:prepare-goal` i tak sam dobiera bound do zakresu.
 
 [KROK 3 — GENERACJA goals.md]
 Dla każdego milestone'u wypisz dokładnie:
