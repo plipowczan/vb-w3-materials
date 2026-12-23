@@ -6,8 +6,8 @@ Komplet materiałów z mojego modułu na kursie Startup Builders #2 (czerwiec 20
 
 | Plik | Co to |
 |---|---|
-| **[PODSUMOWANIE-W3.md](./PODSUMOWANIE-W3.md)** | Podsumowanie obu spotkań (pon + śr) ze znacznikami czasu z nagrań + instrukcja samodzielnego przejścia end-to-end. Przykład przewodni: ClearTable. Zacznij tutaj. |
-| **[PLAYBOOK.md](./PLAYBOOK.md)** | Pełny playbook 7-dniowego MVP: Fazy 0–5, anty-wzorce, realne czasy z pilotażu. Główny dokument. |
+| **[PLAYBOOK.md](./PLAYBOOK.md)** | Pełny playbook 7-dniowego MVP: Fazy 0–5, anty-wzorce, realne czasy z pilotażu. Zacznij tutaj. |
+| **[PODSUMOWANIE-W3.md](./PODSUMOWANIE-W3.md)** | Zapis z edycji kursu z czerwca 2026 na przykładzie ClearTable: co powstało, co się wysypało i jak to naprawić. Do poczytania po playbooku. |
 | **[prompts/](./prompts)** | 4 prompty do wklejenia (Lovable / v0 / dowolny czat): `01-brand` → `02-prd` → `03-reguly` → `04-milestones`. Kolejność obowiązkowa. |
 | **[slides/](./slides)** | Prezentacja ze Spotkania 1 (PDF + HTML, bez notatek mówcy). 👉 **otwórz w przeglądarce:** https://plipowczan.github.io/vb-w3-materials/slides/w3-spotkanie-1.html |
 

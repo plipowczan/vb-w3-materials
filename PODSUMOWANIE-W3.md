@@ -1,5 +1,7 @@
 # Week 3 — od PRD do działającego MVP. Podsumowanie + instrukcja samodzielnego przejścia
 
+> **Uwaga:** to zapis z edycji kursu z czerwca 2026. Nagrania, znaczniki czasu, terminy i grupa dotyczą tamtej edycji. Jeśli budujesz teraz, zacznij od [PLAYBOOK.md](./PLAYBOOK.md).
+>
 > **Dla:** kohorta AI Startup Builders #2 · **Moduł:** MVP & vibe coding (Paweł)
 > **Spotkania:** poniedziałek 08.06 (teoria + demo) i środa 10.06 (praktyka / live build)
 > **Przykład przewodni:** ClearTable PL — cap table dla polskiej sp. z o.o. (dane z W1 Bartka + W2 Damiana)
@@ -51,7 +53,7 @@ Porównaliśmy PRD wygenerowany z **realnych danych** (wywiady Bartka/Damiana, C
 
 ### 1.7 Milestones, /goal i realne czasy [S1 · ~01:14:00–01:22:00]
 - Core Flow rozbijasz na **5 milestonów (M1–M5)**, każdy z binarnym „zrobione".
-- Skill **prepare-goal** zamienia milestony na gotowe komendy **/goal** (G1→G5, gdzie **G5 = deploy**). /goal przyjmuje: zadanie + kryterium walidacji + liczbę iteracji.
+- Skill **prepare-goal** (`/ss:prepare-goal`) zamienia milestony na gotowe komendy **/goal** (G1→G5, gdzie **G5 = deploy**). /goal przyjmuje: zadanie + kryterium walidacji + liczbę iteracji.
 - Realny build na pilotażu: ~**1 h planowania + ~7 h pracy agenta w tle** (Ty wracasz tylko na bramkach). Output ~95% poprawny.
 
 ### 1.8 Brand + design (impeccable) [S1 · ~01:23:00–01:30:00]
@@ -166,13 +168,13 @@ Pełny opis każdej fazy (anty-wzorce, realne czasy) masz w **`PLAYBOOK.md`** w 
 5. Wygeneruj **`prd.md`** — `/prd` (czyta `context/` + `brand.md`) lub `PROMPT_PRD`. Model zrobi audyt wejścia (dopytaj — nie pozwól zgadywać), zaproponuje **cięcie do 1 Core Flow** (zaakceptuj świadomie), wygeneruje PRD ≤ 2 strony. Przeczytaj **§6 Out of scope** i **§7 Open Questions**.
 
 ### Faza 2 — Reguły projektu (~10 min)
-6. Wygeneruj reguły (konstytucję) — `/reguly` → `CLAUDE.md`/`AGENTS.md` (Tech) lub `PROMPT_Reguły` → **Lovable Knowledge** (Builder). Wyprowadzane z `prd.md` + `brand.md`. **Test:** zapytaj narzędzie „jakie są reguły tego projektu?" — ma odpowiedzieć Twoją konstytucją.
+6. Wygeneruj reguły (konstytucję) — `/reguly` → `AGENTS.md`, który wczytuje `CLAUDE.md` (Tech) lub `PROMPT_Reguły` → **Lovable Knowledge** (Builder). Wyprowadzane z `prd.md` + `brand.md`. **Test:** zapytaj narzędzie „jakie są reguły tego projektu?" — ma odpowiedzieć Twoją konstytucją.
 
 ### Faza 3 — Milestones (środa)
 7. Wygeneruj **`goals.md`** — `/milestones` lub `PROMPT_Milestones`. Rozbicie Core Flow na **M1 Fundament → M2 Dane → M3 Core Flow UI → M4 Edge cases → M5 Deploy**, każdy z binarnym DoD.
 
 ### Faza 4 — Build (środa→sobota)
-8. **Track Tech:** `/prepare-goal <opis>` → `/goal <warunek>` w **świeżej sesji** per milestone → agent pracuje w tle → review na bramce → następny. Zawsze świeża sesja per goal.
+8. **Track Tech:** `/ss:prepare-goal <opis>` → `/goal <warunek>` w **świeżej sesji** per milestone → agent pracuje w tle → review na bramce → następny. Zawsze świeża sesja per goal.
 9. **Track Builder:** 1 briefing = 1 ekran/feature → Lovable generuje → **sprawdź w preview** → iteruj 2–3 razy → następny. DoD z `goals.md` wklejasz jako definicję „zrobione".
 10. **Testuj między milestonami** — 15 min preview > 3 h debugowania w piątek. Bloker > 30 min → pytanie na grupie.
 
