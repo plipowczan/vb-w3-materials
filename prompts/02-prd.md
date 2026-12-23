@@ -52,7 +52,7 @@ Dokładnie ta struktura. Każda sekcja maksymalnie pół strony. Sekcja bez tre�
 # PRD — {NAZWA} (MVP 7 dni)
 
 > **Cel dokumentu:** Spiąć input z Week 1 / Week 2 w wykonalny PRD pod 7-dniowe MVP.
-> **Track / Stack:** {Track Tech: Claude Code + Next.js 15 + Supabase + Vercel | Track Builder: Lovable/v0 + Supabase + Vercel}
+> **Track / Stack:** {Track Tech: Claude Code + Next.js + Supabase + Vercel | Track Builder: Lovable/v0 + Supabase + Vercel}
 > **Data:** {YYYY-MM-DD} · **Status:** live dokument (aktualizowany przez cały tydzień)
 
 ## §1 — Problem-Solution Fit + Value Proposition
@@ -75,7 +75,7 @@ Dokładnie JEDNA user story end-to-end:
 Kształt danych Core Flow. Track Tech → interfejsy TypeScript; Track Builder → tabele Supabase opisane słownie (nazwa, pola, typy, relacje). Jeśli encji > 5 → zakres za szeroki, wróć do §3 i tnij.
 
 ## §5 — Tech stack lock (Track + wersje)
-JEDEN track, konkretne wersje (Next.js 15, nie "latest"). Zmiana tracku w środku tygodnia = restart.
+JEDEN track, konkretne wersje (np. "Next.js 16", nie "latest"; sprawdź bieżącą stabilną). Zmiana tracku w środku tygodnia = restart.
 **Brand reference (podsekcja, zawsze):** wklej esencję z brand.md — HEX-y, fonty, 1-2 zdania voice & tone (5-8 linii). PRD musi być samowystarczalny dla agenta. Jeśli brand.md nie istnieje → to pytanie do mnie, nie do zmyślenia.
 
 ## §6 — Out of scope (min. 5 rzeczy, które kuszą, ale NIE wchodzą)
